@@ -1,0 +1,11 @@
+word="banana"
+print(word[1])
+print(word[1:])
+print(word[:6])
+print(word[1:6])
+print(word[:])
+print(word[::-1])
+print(word[-5:-1])
+print(word[-6:])
+print(word[-5:])
+print(word[-1])
